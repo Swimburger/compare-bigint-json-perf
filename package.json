@@ -1,5 +1,5 @@
 {
-    "name": "temp-json",
+    "name": "compare-bigint-json-perf",
     "version": "1.0.0",
     "description": "",
     "type": "module",
