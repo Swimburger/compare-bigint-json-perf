@@ -1,0 +1,26 @@
+{
+    "name": "temp-json",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "build": "tsc -p tsconfig.json",
+        "bench": "node --expose-gc --import tsx bench/bench.ts",
+        "bench:quick": "node --expose-gc --import tsx bench/bench.ts --duration=100 --small",
+        "bench:medium": "node --expose-gc --import tsx bench/bench.ts --duration=100 --medium",
+        "bench:profile": "node --cpu-prof --expose-gc --import tsx bench/bench.ts --duration=1500 --large",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^22.9.0",
+        "decimal.js": "^10.6.0",
+        "tsx": "^4.19.1",
+        "typescript": "^5.9.3",
+        "vitest": "^3.2.4"
+    }
+}
